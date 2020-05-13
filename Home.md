@@ -7,6 +7,16 @@ Welcome to the TanksGame wiki!
 
 
 # Initial architecture
+## Overall Strategy
+The initial architecture strategy that the team would be going for is to use a product that is already commercially available and make further enhancements to it. In this case, the team would base their work on the given Tank Game solution found from a GitHub repository and build ideas around the current solution. As the available solution has already got the fundamentals of the game in place, the team could focus on further enhancements for the game and fix any bugs or issues that may arise from the original game. 
+
+## Modelling solutions
+In terms of the modelling solutions, the team plans to implement the UML component diagram as this entire project would come in the form of software and there would be no hardware component to it. Therefore, the team plans to use this modelling solution to map out new classes in the program to be implemented and define their relationship with the current classes available. At the same time, the team is already familiar with this modelling solution and thus, it could easily be integrated into their workflow.
+
+However, the team may not necessarily stick to this solution for the entire time and would have to come out with some alternatives if there are other issues that may occur. Therefore, an alternative solution is to use free-form diagrams, which are a lot more flexible as it allows the team to explore different parts of the solution in a collaborative manner. Therefore, it could easily work as a fallback plan if the team were to model out parts of the program that were not initially thought of. At the same time, the team can easily use this solution when explaining their ideas on the implementation of a system.
+
+## Modelling strategies
+In terms of the modelling strategies, the team would opt for informal modelling sessions as there are only 4 members working in the team and there is not really any need for regulations to be set in place during those meeting sessions. At the same time, this strategy allows for a more flexible communication with the stakeholders and enables the team to collaborate freely in modelling the product solution. Despite the disadvantage being that this strategy may not motivate the team to cover every issue, the team lead will be elected as the facilitator for each modelling discussion session to counteract this problem.
 
 
 # Scope/initial requirements
@@ -18,7 +28,15 @@ Welcome to the TanksGame wiki!
 # Risks 
 
 # Assumptions
-
+## Key assumptions and decisions
+a. The project’s cost will not change from the initially stated cost.
+b. The initial list of extension of features is subject to more additions or can be reduced.
+c. The project will follow the Disciplined Agile Delivery method throughout the project’s lifespan
+d. There will be no changes made to the team working on the project.
+e. The solution will be built on C# and new libraries may be added based on suitability
+f. The solution will be worked on by the team members on a shared GitHub repository throughout the period.
+g. The scope of the project will not change from the initial scope set
+h. The same team will be working on the project throughout the entire Disciplined Agile Delivery period
 
 # Software development process
 
