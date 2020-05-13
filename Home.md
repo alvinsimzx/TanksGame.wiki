@@ -30,13 +30,21 @@ In terms of the modelling strategies, the team would opt for informal modelling 
 # Assumptions
 ## Key assumptions and decisions
 a. The project’s cost will not change from the initially stated cost.
+
 b. The initial list of extension of features is subject to more additions or can be reduced.
+
 c. The project will follow the Disciplined Agile Delivery method throughout the project’s lifespan
+
 d. There will be no changes made to the team working on the project.
+
 e. The solution will be built on C# and new libraries may be added based on suitability
+
 f. The solution will be worked on by the team members on a shared GitHub repository throughout the period.
+
 g. The scope of the project will not change from the initial scope set
+
 h. The same team will be working on the project throughout the entire Disciplined Agile Delivery period
+
 
 # Software development process
 
