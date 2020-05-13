@@ -28,7 +28,7 @@ Welcome to the TanksGame wiki!
 
 ## 2. Budget constraints
 
-## 3. communication plans
+## 3. Communication plans
 The main channel of communication between the team members would be through various online platforms, such as Skype and Slack. Generally, the preferred way of communication between the team would be face-to-face communication in a shared environment as it is deemed the most effective kind of communication since everyone in the team would be physically present and are able to hear ideas in a direct sense. However, the current pandemic situation does not allow this method to be utilised as everyone in the team is confined to their homes and it is unknown when a physical face-to-face meeting can actually be held. Therefore, the team will have to look into various ways that can simulate such similar communication environments and that would involve the use of various online messaging and conferencing platforms. 
 
 The team plans to use online video chat platforms, such as Skype, to host weekly meetings that would be aimed to help the team understand the week’s task as a whole as well as allow each team member to voice out their suggestions on any issues that need to be looked at. These weekly Skype meetings will have to have a specific date and time in each week that suits every team member’s schedule.
