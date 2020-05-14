@@ -20,6 +20,12 @@ In terms of the modelling strategies, the team would opt for informal modelling 
 
 
 # Scope/initial requirements
+There are several major stakeholders involve in this project, namely
+* Product Owner: Provide the necessary funding to the development. Provide constructive feedback and requirements to the team.
+* Development Team: Develop a solution that the product owner wants and the users enjoy using.
+* User: Enjoy playing the game and provide constructive feedback.
+
+![XX](https://user-images.githubusercontent.com/43836186/81886125-7c557b80-95ce-11ea-814a-7032149323c6.png)
 
 # Cost estimation & Funding strategy 
 
