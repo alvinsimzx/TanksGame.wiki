@@ -75,6 +75,10 @@ The phases of this process consist of product backlog, sprint backlog, sprint de
 # Other project details
 
 ## 1. Team makeup (resourcing plan)
+The team will consist of 4 members, Elwin, Alvin, Thon and Chan, one of which will be elected as the team lead and the rest would be the team members assisting the team lead in developing the product. Work will be split evenly amongst the team members. The team will have to respond to the project owner who is the lecturer of this unit.
+
+In terms of resources, the team has to first decide on what existing game in GitHub that the team wants to improve. After that, the team will have to appeal to the project owner to evaluate that the selected game is appropriate for this project. A project vision is to be made to further elaborate on the intended project planning phase. After the inception phase, the team will require the necessary hardware to carry out the project such as laptops, internet connection, and electricity. The team will then have to work on the same GitHub repository for version control, create Trello boards and Toggl to keep track of the progress of the team. Constant documentation is to be made by the team during the entire process of the project.
+
 
 ## 2. Communication plans
 The main channel of communication between the team members would be through various online platforms, such as Skype and Slack. Generally, the preferred way of communication between the team would be face-to-face communication in a shared environment as it is deemed the most effective kind of communication since everyone in the team would be physically present and are able to hear ideas in a direct sense. However, the current pandemic situation does not allow this method to be utilised as everyone in the team is confined to their homes and it is unknown when a physical face-to-face meeting can actually be held. Therefore, the team will have to look into various ways that can simulate such similar communication environments and that would involve the use of various online messaging and conferencing platforms. 
