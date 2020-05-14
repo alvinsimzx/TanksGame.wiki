@@ -72,9 +72,7 @@ The phases of this process consist of product backlog, sprint backlog, sprint de
 
 ## 1. Team makeup (resourcing plan)
 
-## 2. Budget constraints
-
-## 3. Communication plans
+## 2. Communication plans
 The main channel of communication between the team members would be through various online platforms, such as Skype and Slack. Generally, the preferred way of communication between the team would be face-to-face communication in a shared environment as it is deemed the most effective kind of communication since everyone in the team would be physically present and are able to hear ideas in a direct sense. However, the current pandemic situation does not allow this method to be utilised as everyone in the team is confined to their homes and it is unknown when a physical face-to-face meeting can actually be held. Therefore, the team will have to look into various ways that can simulate such similar communication environments and that would involve the use of various online messaging and conferencing platforms. 
 
 The team plans to use online video chat platforms, such as Skype, to host weekly meetings that would be aimed to help the team understand the week’s task as a whole as well as allow each team member to voice out their suggestions on any issues that need to be looked at. These weekly Skype meetings will have to have a specific date and time in each week that suits every team member’s schedule.
@@ -84,7 +82,7 @@ Besides normal meetings, the team will use business communication platforms, suc
 In terms of shared work environments, the team will also be sharing a single GitHub repository to work from, whereby each member would be working from their own working branch directory. GitHub’s wiki feature would also enable the team to provide any explanations on the work that they have completed, which will help other team members in the future who wish to make changes to the program and requires some form of documentation to read from.
 
 
-## 4. Escalation procedures 
+## 3. Escalation procedures 
 As a team we understand that people and teams do not always work well together. Therefore, an escalation procedure is essential to escalate the issue to the superior for resolution.
 
 When a certain project stakeholder is not willing to or is not able to do a certain activity he or she is responsible for, it is advised that he/she should seek help immediately in the team chat and the team leader should respond and seek a solution immediately. At this stage, any team members that could provide a solution is all welcomed to provide one to ensure the smooth going of the project.
