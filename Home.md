@@ -69,4 +69,11 @@ Besides normal meetings, the team will use business communication platforms, suc
 In terms of shared work environments, the team will also be sharing a single GitHub repository to work from, whereby each member would be working from their own working branch directory. GitHub’s wiki feature would also enable the team to provide any explanations on the work that they have completed, which will help other team members in the future who wish to make changes to the program and requires some form of documentation to read from.
 
 
-## 4. escalation procedures 
+## 4. Escalation procedures 
+As a team we understand that people and teams do not always work well together. Therefore, an escalation procedure is essential to escalate the issue to the superior for resolution.
+
+When a certain project stakeholder is not willing to or is not able to do a certain activity he or she is responsible for, it is advised that he/she should seek help immediately in the team chat and the team leader should respond and seek a solution immediately. At this stage, any team members that could provide a solution is all welcomed to provide one to ensure the smooth going of the project.
+
+If an issue or a suggestion arises that the team leader could not decide on, a voting process should be held to ensure everyone voice out their opinions, cases with more votes win.
+
+If a team member could not contribute anything to the project for a long time, the team should consider having him or her removed from the team.
