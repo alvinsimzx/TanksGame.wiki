@@ -32,6 +32,15 @@ There are several major stakeholders involve in this project, namely
 # Release plan
 
 # Risks 
+|Risk | Mitigation strategy / Contingency plan|
+| --- | ----|
+|The programme may not be able to be completed on time | The team should set deadlines for each goal and carefully plan for a schedule to keep track of the deadlines that have to be met for each goal|
+|Some teammates may not be able to do  their section of the work due to difficulty in figuring out the codes | Other teammates have to be helpful and be ready to help others as well as ask for help. The team lead should also periodically ask for status updates |
+| The project owner may not be able to understand the features being developed | The team should make an effort in doing good documentation while developing the project so that the project owner can stay up to date about their product. |
+| There may be some internet connection issues that may affect the progression of the project | If such scenario happens, the team member facing the problem should call their teammates to tell them of their current situation so that the team can cover up or come up with another plan to accommodate for the loss. |
+| Some members may not be satisfied with the decision made | A consensus must be achieved after every meeting or decision made so that everyone is on the same page. The team lead should ensure this by bringing up the question if everyone is accepting with the idea.|
+| The planning process may not go well which may affect the end product | The team should take time in preparing for the project and carefully coming up with design plans to avoid many issues that may occur that will disrupt the outcome of the intended results. The plans should be documented as well and be referred to periodically. |
+| Sudden appearance of unidentified issues halfway through the project | Try to prepare for the worst possible outcome for the project and try to think bigger of other possible outcomes apart from just one scenario. |
 
 # Assumptions
 ## Key assumptions and decisions
