@@ -28,6 +28,10 @@ There are several major stakeholders involve in this project, namely
 ![XX](https://user-images.githubusercontent.com/43836186/81886125-7c557b80-95ce-11ea-814a-7032149323c6.png)
 
 # Cost estimation & Funding strategy 
+The team decided that a funding strategy is to be decided on should there be any circumstances that a need for funds is to occur. A total of three strategies were revealed to the team to choose. The team eventually decided on using the stage gate method for a secure funding approach. Stage gate is a way of funding whereby the project owner will provide the team with a sufficient amount of funding to last for a period of time or until a goal is reached. Once that period of time is up or if a goal is reached, the team will then receive some more funding to further the development process. If the project is not going as well as planned, the team will have to reevaluate the viability of the project to obtain further funding.
+
+A stage gate strategy is essentially a way for a more stable income for the project development process as the steady flow of funds will allow the team to better manage their fundings with lower risks of overspending. Stage gate also allows the team to not rely heavily on the initial cost estimation as it may be inaccurate or insufficient for the team to proceed with the project. Using a stage gate will allow the team to be more mindful of the development at hand as the team will have to evaluate the project if it does not meet the requirements.
+
 
 # Release plan
 
