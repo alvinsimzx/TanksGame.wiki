@@ -47,6 +47,11 @@ h. The same team will be working on the project throughout the entire Discipline
 
 
 # Software development process
+The software development process that the team decided to follow is the agile and scrum development process. The team believes that this development process is suit for the team because it suits the project needs, it is fast moving, releasing often and responsive to the product owner.
+
+There could be many changes to the project along the way, therefore, with the team moving in one direction, working in sprints of weeks, the team could always get the product owner’s feedback after building and releasing usable software. Besides, it is easier for the team to track bugs or roll back to a previous product version if something more serious is broken.
+
+The phases of this process consist of product backlog, sprint backlog, sprint design and develop, release working software, feedback and validation (add to backlog) from the product owner and planning the next sprint.
 
 # Other project details
 
