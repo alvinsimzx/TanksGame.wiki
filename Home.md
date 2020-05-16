@@ -34,7 +34,7 @@ A stage gate strategy is essentially a way for a more stable income for the proj
 
 
 # Release plan
-
+![XX](https://user-images.githubusercontent.com/43836186/81886125-7c557b80-95ce-11ea-814a-7032149323c6.png)
 # Risks 
 |Risk | Mitigation strategy / Contingency plan|
 | --- | ----|
