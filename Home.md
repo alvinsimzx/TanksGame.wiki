@@ -34,7 +34,10 @@ A stage gate strategy is essentially a way for a more stable income for the proj
 
 
 # Release plan
-![XX](https://user-images.githubusercontent.com/43836186/81886125-7c557b80-95ce-11ea-814a-7032149323c6.png)
+The image below shows the release plan for the program, which is created from Gantt Chart. Based on the chart, it could be seen that there would be 5 weeks in total and they are separated into 3 different phases, which are inception phase, construction phase, and transition phase.
+
+![ReleasePlan](https://github.com/alvinsimzx/TanksGame/blob/master/img/ReleasePlan.png)
+
 # Risks 
 |Risk | Mitigation strategy / Contingency plan|
 | --- | ----|
