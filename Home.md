@@ -4,7 +4,7 @@ Welcome to the TanksGame wiki!
 
 
 # Problem
-
+Currently, the gaming industry, together with technology, has been growing rapidly throughout the years. In fact, there are hundreds of games being developed and published to the public every single day. With the enormous amount of games being exposed to people, especially children and teenagers, they are able to try out different games whenever they want through various platforms. Eventually, this would cause them to not know the original gaming culture and environment, as they might take all the games which spent countless developers' time to develop for granted. Through the product that the team is going to promote, the organisation wishes that the new generations of gamers, which would be the teenagers and children, could have a chance to try out one of classic games in the past, and even appreciate the effort of the developers on evolving games and technology throughout the years. Even more, the organisation aims to help the users to maintain the great gaming culture which has been shown in the past through the product. If this product becomes a success, it would not only bring benefit for the organisation such as the organisation would be hyped on developing more games and having more influence in the gaming industry, but eventually the entire game industry would also be benefitted as people would appreciate their efforts on developing great and meaningful programs.  
 
 # Initial architecture
 ## Overall Strategy
