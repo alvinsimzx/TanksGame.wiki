@@ -1,22 +1,28 @@
 Welcome to the TanksGame wiki!
 
 # Executive Summary
+Let’s go back to the days, the simpler days, where technology was on the rise, where games were starting to get picked up in speed, all those “retro” games that were engraved into the hearts of many till this day. Our organization wishes to recreate that nostalgic feeling back in the days and one way of doing it is to revive one of the older games to fit with the audience of this day and age. 
 
+This project is to highlight how a simple tank game from the past can be revived into a game that younger generations will play with joy and older generations to experience in nostalgia. The purpose of this project is to revive a retro tank game by adding interesting features and add-ons. This report will summarize how the team envisions the coming project process as well as some predictions of what is going to happen. The project is aimed to take place in the span of around 5 weeks. This project can benefit a large audience apart from the teenagers and kids including many adults as this game will bring much nostalgia to many adults who played it back in the days. 
+
+In the original tank game, it is a 2-player game where each player would control a tank and try to shoot each other in three different maps. The game ends if one of the players’ health points has gone down to zero. In terms of the way the tanks shoot, each tank has 2 different kinds of weapons, which are unlimited bullets that would only deal with 5 damage and 5 initial missiles which will deal 15 damage. All the controls that are used during the gameplay could be done by keyboard keys.
+
+To revive young generations’ excitement, interest, and passion towards the retro game, the program needs to be improved. In this project, the organization would use the Disciplined Agile Delivery (DAD) process framework as the software development process to ensure the quality of the improved program, which the program would accurately fulfill the stakeholders' needs and customers’ requirements. Basically, DAD is a learning-oriented hybrid agile approach, which tends to focus more on people, goals, enterprise, and the solution, to solve an IT problem. It is a unique framework as it adopted some best practices such as scrum, extreme programming (XP), Agile Modeling (AM), and Unified Process (UP). Not only that, but there are also various goals required to be achieved in the three phases in DAD, which are the inception phase, construction phase, and transition phase. Therefore, using the DAD framework would surely help the organization to achieve the goals and vision in this project.
 
 # Problem
-Currently, the gaming industry, together with technology, has been growing rapidly throughout the years. In fact, there are hundreds of games being developed and published to the public every single day. With the enormous amount of games being exposed to people, especially children and teenagers, they are able to try out different games whenever they want through various platforms. Eventually, this would cause them to not know the original gaming culture and environment, as they might take all the games which spent countless developers' time to develop for granted. Through the product that the team is going to promote, the organisation wishes that the new generations of gamers, which would be the teenagers and children, could have a chance to try out one of classic games in the past, and even appreciate the effort of the developers on evolving games and technology throughout the years. Even more, the organisation aims to help the users to maintain the great gaming culture which has been shown in the past through the product. If this product becomes a success, it would not only bring benefit for the organisation such as the organisation would be hyped on developing more games and having more influence in the gaming industry, but eventually the entire game industry would also be benefitted as people would appreciate their efforts on developing great and meaningful programs.  
+Currently, the gaming industry, together with technology, has been growing rapidly throughout the years. In fact, there are hundreds of games being developed and published to the public every single day. With the enormous amount of games being exposed to people, especially children and teenagers, they are able to try out different games whenever they want through various platforms. Eventually, this would cause them to not know the original gaming culture and environment, as they might take all the games which spent countless developers' time to develop for granted. Through the product that the team is going to promote, the organisation wishes that the new generations of gamers, which would be the teenagers and children, could have a chance to try out one of classic games in the past, and even appreciate the effort of the developers on evolving games and technology throughout the years. Even more, the organisation aims to help the users to maintain the great gaming culture which has been shown in the past through the product. If this product becomes a success, it would not only bring benefit for the organisation such as the organisation would be hyped on developing more games and having more influence in the gaming industry, but eventually, the entire game industry would also be benefitted as people would appreciate their efforts on developing great and meaningful programs.  
 
 # Initial architecture
 ## Overall Strategy
 The initial architecture strategy that the team would be going for is to use a product that is already commercially available and make further enhancements to it. In this case, the team would base their work on the given Tank Game solution found from a GitHub repository and build ideas around the current solution. As the available solution has already got the fundamentals of the game in place, the team could focus on further enhancements for the game and fix any bugs or issues that may arise from the original game. 
 
 ## Modelling solutions
-In terms of the modelling solutions, the team plans to implement the UML component diagram as this entire project would come in the form of software and there would be no hardware component to it. Therefore, the team plans to use this modelling solution to map out new classes in the program to be implemented and define their relationship with the current classes available. At the same time, the team is already familiar with this modelling solution and thus, it could easily be integrated into their workflow.
+In terms of the modeling solutions, the team plans to implement the UML component diagram as this entire project would come in the form of software and there would be no hardware component to it. Therefore, the team plans to use this modeling solution to map out new classes in the program to be implemented and define their relationship with the current classes available. At the same time, the team is already familiar with this modeling solution and thus, it could easily be integrated into their workflow.
 
 However, the team may not necessarily stick to this solution for the entire time and would have to come out with some alternatives if there are other issues that may occur. Therefore, an alternative solution is to use free-form diagrams, which are a lot more flexible as it allows the team to explore different parts of the solution in a collaborative manner. Therefore, it could easily work as a fallback plan if the team were to model out parts of the program that were not initially thought of. At the same time, the team can easily use this solution when explaining their ideas on the implementation of a system.
 
 ## Modelling strategies
-In terms of the modelling strategies, the team would opt for informal modelling sessions as there are only 4 members working in the team and there is not really any need for regulations to be set in place during those meeting sessions. At the same time, this strategy allows for a more flexible communication with the stakeholders and enables the team to collaborate freely in modelling the product solution. Despite the disadvantage being that this strategy may not motivate the team to cover every issue, the team lead will be elected as the facilitator for each modelling discussion session to counteract this problem.
+In terms of the modeling strategies, the team would opt for informal modeling sessions as there are only 4 members working in the team and there is not really any need for regulations to be set in place during those meeting sessions. At the same time, this strategy allows for more flexible communication with the stakeholders and enables the team to collaborate freely in modeling the product solution. Despite the disadvantage being that this strategy may not motivate the team to cover every issue, the team lead will be elected as the facilitator for each modeling discussion session to counteract this problem.
 
 
 # Scope/initial requirements
@@ -28,32 +34,32 @@ There are several major stakeholders involve in this project, namely
 ![XX](https://user-images.githubusercontent.com/43836186/81886125-7c557b80-95ce-11ea-814a-7032149323c6.png)
 
 # Cost estimation & Funding strategy 
-The team decided that a funding strategy is to be decided on should there be any circumstances that a need for funds is to occur. A total of three strategies were revealed to the team to choose. The team eventually decided on using the stage gate method for a secure funding approach. Stage gate is a way of funding whereby the project owner will provide the team with a sufficient amount of funding to last for a period of time or until a goal is reached. Once that period of time is up or if a goal is reached, the team will then receive some more funding to further the development process. If the project is not going as well as planned, the team will have to reevaluate the viability of the project to obtain further funding.
+The team decided that a funding strategy is to be decided on should there be any circumstances that a need for funds is to occur. A total of three strategies were revealed to the team to choose from. The team eventually decided on using the stage-gate method for a secure funding approach. Stage gate is a way of funding whereby the project owner will provide the team with a sufficient amount of funding to last for a period of time or until a goal is reached. Once that period of time is up or if a goal is reached, the team will then receive some more funding to further the development process. If the project is not going as well as planned, the team will have to reevaluate the viability of the project to obtain further funding.
 
-A stage gate strategy is essentially a way for a more stable income for the project development process as the steady flow of funds will allow the team to better manage their fundings with lower risks of overspending. Stage gate also allows the team to not rely heavily on the initial cost estimation as it may be inaccurate or insufficient for the team to proceed with the project. Using a stage gate will allow the team to be more mindful of the development at hand as the team will have to evaluate the project if it does not meet the requirements.
+A stage-gate strategy is essentially a way for a more stable income for the project development process as the steady flow of funds will allow the team to better manage their fundings with lower risks of overspending. Stage gate also allows the team to not rely heavily on the initial cost estimation as it may be inaccurate or insufficient for the team to proceed with the project. Using a stage-gate will allow the team to be more mindful of the development at hand as the team will have to evaluate the project if it does not meet the requirements.
 
 
 # Release plan
-The image below shows the release plan for the program, which is created from Gantt Chart. Based on the chart, it could be seen that there would be 5 weeks in total and they are separated into 3 different phases, which are inception phase, construction phase, and transition phase.
+The image below shows the release plan for the program, which is created from the Gantt Chart. Based on the chart, it could be seen that there would be 5 weeks in total and they are separated into 3 different phases, which are the inception phase, construction phase, and transition phase.
 
 ![ReleasePlan](https://github.com/alvinsimzx/TanksGame/blob/master/img/ReleasePlan.png)
 
 # Risks 
 |Risk | Mitigation strategy / Contingency plan|
 | --- | ----|
-|The programme may not be able to be completed on time | The team should set deadlines for each goal and carefully plan for a schedule to keep track of the deadlines that have to be met for each goal|
-|Some teammates may not be able to do  their section of the work due to difficulty in figuring out the codes | Other teammates have to be helpful and be ready to help others as well as ask for help. The team lead should also periodically ask for status updates |
+|The program may not be able to be completed on time | The team should set deadlines for each goal and carefully plan for a schedule to keep track of the deadlines that have to be met for each goal|
+|Some teammates may not be able to do their section of the work due to difficulty in figuring out the codes | Other teammates have to be helpful and be ready to help others as well as ask for help. The team lead should also periodically ask for status updates |
 | The project owner may not be able to understand the features being developed | The team should make an effort in doing good documentation while developing the project so that the project owner can stay up to date about their product. |
 | There may be some internet connection issues that may affect the progression of the project | If such scenario happens, the team member facing the problem should call their teammates to tell them of their current situation so that the team can cover up or come up with another plan to accommodate for the loss. |
 | Some members may not be satisfied with the decision made | A consensus must be achieved after every meeting or decision made so that everyone is on the same page. The team lead should ensure this by bringing up the question if everyone is accepting with the idea.|
-| The planning process may not go well which may affect the end product | The team should take time in preparing for the project and carefully coming up with design plans to avoid many issues that may occur that will disrupt the outcome of the intended results. The plans should be documented as well and be referred to periodically. |
+| The planning process may not go well which may affect the end product | The team should take time in preparing for the project and carefully coming up with design plans to avoid any issues that may occur that will disrupt the outcome of the intended results. The plans should be documented as well and be referred to periodically. |
 | Sudden appearance of unidentified issues halfway through the project | Try to prepare for the worst possible outcome for the project and try to think bigger of other possible outcomes apart from just one scenario. |
 
 # Assumptions
 ## Key assumptions and decisions
 a. The project’s cost will not change from the initially stated cost.
 
-b. The initial list of extension of features is subject to more additions or can be reduced.
+b. The initial list of extensions of features is subject to more additions or can be reduced.
 
 c. The project will follow the Disciplined Agile Delivery method throughout the project’s lifespan
 
@@ -69,16 +75,16 @@ h. The same team will be working on the project throughout the entire Discipline
 
 
 # Software development process
-The software development process that the team decided to follow is the agile and scrum development process. The team believes that this development process is suit for the team because it suits the project needs, it is fast moving, releasing often and responsive to the product owner.
+The software development process that the team decided to follow is the agile and scrum development process. The team believes that this development process is suited for the team because it suits the project needs, it is fast-moving, releasing often, and responsive to the product owner.
 
 There could be many changes to the project along the way, therefore, with the team moving in one direction, working in sprints of weeks, the team could always get the product owner’s feedback after building and releasing usable software. Besides, it is easier for the team to track bugs or roll back to a previous product version if something more serious is broken.
 
-The phases of this process consist of product backlog, sprint backlog, sprint design and develop, release working software, feedback and validation (add to backlog) from the product owner and planning the next sprint.
+The phases of this process consist of product backlog, sprint backlog, sprint design and development, release working software, feedback and validation (add to backlog) from the product owner, and planning the next sprint.
 
 # Other project details
 
 ## 1. Team makeup (resourcing plan)
-The team will consist of 4 members, Elwin, Alvin, Thon and Chan, one of which will be elected as the team lead, and also the architecture owner, and the rest would be the team members assisting the team lead in developing the product. Work will be split evenly amongst the team members. The team will have to respond to the project owner who is the lecturer of this unit.
+The team will consist of 4 members, Elwin, Alvin, Thon, and Chan, one of which will be elected as the team lead, and also the architecture owner, and the rest would be the team members assisting the team leads in developing the product. Work will be split evenly amongst the team members. The team will have to respond to the project owner who is the lecturer of this unit.
 
 The project will consist of a variety of people in many different roles. As mentioned before, the lecturer of this unit will act as the product owner, who will have a set of requirements that have to be fulfilled by the team working on the project. Furthermore, the architecture owner of this project will be the original owner of the Tank Game. This is because the person in question has the initial implementation of the Tank Game project and the team will be making improvements over the original version of the game. 
 
@@ -97,9 +103,9 @@ In terms of shared work environments, the team will also be sharing a single Git
 
 
 ## 3. Escalation procedures 
-As a team we understand that people and teams do not always work well together. Therefore, an escalation procedure is essential to escalate the issue to the superior for resolution.
+As a team, we understand that people and teams do not always work well together. Therefore, an escalation procedure is essential to escalating the issue to the superior for resolution.
 
-When a certain project stakeholder is not willing to or is not able to do a certain activity he or she is responsible for, it is advised that he/she should seek help immediately in the team chat and the team leader should respond and seek a solution immediately. At this stage, any team members that could provide a solution is all welcomed to provide one to ensure the smooth going of the project.
+When a certain project stakeholder is not willing to or is not able to do a certain activity he or she is responsible for, it is advised that he/she should seek help immediately in the team chat and the team leader should respond and seek a solution immediately. At this stage, any team members that could provide a solution are all welcomed to provide one to ensure the smooth going of the project.
 
 If an issue or a suggestion arises that the team leader could not decide on, a voting process should be held to ensure everyone voice out their opinions, cases with more votes win.
 
