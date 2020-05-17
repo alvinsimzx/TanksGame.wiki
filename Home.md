@@ -32,16 +32,34 @@ In terms of the modeling strategies, the team would opt for informal modeling se
 
 
 # Scope/initial requirements
-There are several major stakeholders involve in this project, namely
-* Product Owner: Provide the necessary funding to the development. Provide constructive feedback and requirements to the team.
-* Development Team: Develop a solution that the product owner wants and the users enjoy using.
+The expected scope for this project is not too big. The software solution developed must be able to run and deploy . A number of new features must be added into the game before the deadline hits. The max number of features to be implemented into the game is 15. 
+
+There are several major stakeholders involved in this project, along with their goals in this project, namely
+* Product Owner: Provide necessary funding to the development. Provide constructive feedback and requirements to the team.
+* Development Team of 4 members: Develop a solution that the product owner wants and the users enjoy using.
 * User: Enjoy playing the game and provide constructive feedback.
+
+The main limitation of this project is the available time for the development team to develop the project solution. Therefore, once the project deadline hits, the team will not continue with the development of this project anymore.
+
+If there are any changes to the initial requirements, the appropriate change management functions will take place.
+
+The list of features to be implemented in the coming two sprints:
+* Change the direction of the tanks
+* Add a limited time power-up weapon
+* Implement 4 player mode with bigger map
+* Implement treasure hunt mode
+* Implement power-up which increases the strength or speed of the tanks
+* Implement collision effect on the tanks
+
+Use Case Diagram:
+
+![UCD](https://user-images.githubusercontent.com/43836186/82136790-b5e2ec80-9843-11ea-960b-7e4b9958a5e3.PNG)
+
 
 # Cost estimation & Funding strategy 
 The team decided that a funding strategy is to be decided on should there be any circumstances that a need for funds is to occur. A total of three strategies were revealed to the team to choose from. The team eventually decided on using the stage-gate method for a secure funding approach. Stage gate is a way of funding whereby the project owner will provide the team with a sufficient amount of funding to last for a period of time or until a goal is reached. Once that period of time is up or if a goal is reached, the team will then receive some more funding to further the development process. If the project is not going as well as planned, the team will have to reevaluate the viability of the project to obtain further funding.
 
 A stage-gate strategy is essentially a way for a more stable income for the project development process as the steady flow of funds will allow the team to better manage their fundings with lower risks of overspending. Stage gate also allows the team to not rely heavily on the initial cost estimation as it may be inaccurate or insufficient for the team to proceed with the project. Using a stage-gate will allow the team to be more mindful of the development at hand as the team will have to evaluate the project if it does not meet the requirements.
-
 
 # Release plan
 The image below shows the release plan for the program, which is created from the Gantt Chart. Based on the chart, it could be seen that there would be 5 weeks in total and they are separated into 3 different phases, which are the inception phase, construction phase, and transition phase.
