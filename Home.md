@@ -67,15 +67,16 @@ The image below shows the release plan for the program, which is created from th
 ![ReleasePlan](https://github.com/alvinsimzx/TanksGame/blob/master/img/ReleasePlan.png)
 
 # Risks 
-|Risk | Mitigation strategy / Contingency plan|
-| --- | ----|
-|The program may not be able to be completed on time | The team should set deadlines for each goal and carefully plan for a schedule to keep track of the deadlines that have to be met for each goal|
-|Some teammates may not be able to do their section of the work due to difficulty in figuring out the codes | Other teammates have to be helpful and be ready to help others as well as ask for help. The team lead should also periodically ask for status updates |
-| The project owner may not be able to understand the features being developed | The team should make an effort in doing good documentation while developing the project so that the project owner can stay up to date about their product. |
-| There may be some internet connection issues that may affect the progression of the project | If such scenario happens, the team member facing the problem should call their teammates to tell them of their current situation so that the team can cover up or come up with another plan to accommodate for the loss. |
-| Some members may not be satisfied with the decision made | A consensus must be achieved after every meeting or decision made so that everyone is on the same page. The team lead should ensure this by bringing up the question if everyone is accepting with the idea.|
-| The planning process may not go well which may affect the end product | The team should take time in preparing for the project and carefully coming up with design plans to avoid any issues that may occur that will disrupt the outcome of the intended results. The plans should be documented as well and be referred to periodically. |
-| Sudden appearance of unidentified issues halfway through the project | Try to prepare for the worst possible outcome for the project and try to think bigger of other possible outcomes apart from just one scenario. |
+The table below shows the list of possible critical project risks that the tea might face along the way. The table is made in accordance to the DAD framework where it includes the the risk, mitigation strategy, probability of the risk happening, and the impact and magnitude that it will bring.
+|Risk | Mitigation strategy / Contingency plan| Probability (%) | Impact (1-10) | Magnitude |
+| --- | --- | --- | --- | --- |
+|The program may not be able to be completed on time | The team should set deadlines for each goal and carefully plan for a schedule to keep track of the deadlines that have to be met for each goal| 80 | 10 | 8 |
+|Some teammates may not be able to do their section of the work due to difficulty in figuring out the codes | Other teammates have to be helpful and be ready to help others as well as ask for help. The team lead should also periodically ask for status updates | 60 | 8 | 4.8 |
+| The project owner may not be able to understand the features being developed | The team should make an effort in doing good documentation while developing the project so that the project owner can stay up to date about their product. | 60 | 6 | 3.6 |
+| There may be some internet connection issues that may affect the progression of the project | If such scenario happens, the team member facing the problem should call their teammates to tell them of their current situation so that the team can cover up or come up with another plan to accommodate for the loss. | 50 | 7 | 3.5 |
+| Some members may not be satisfied with the decision made | A consensus must be achieved after every meeting or decision made so that everyone is on the same page. The team lead should ensure this by bringing up the question if everyone is accepting with the idea.| 30 | 2 | 6 |
+| The planning process may not go well which may affect the end product | The team should take time in preparing for the project and carefully coming up with design plans to avoid any issues that may occur that will disrupt the outcome of the intended results. The plans should be documented as well and be referred to periodically. | 60 | 9 | 5.4 |
+| Sudden appearance of unidentified issues halfway through the project | Try to prepare for the worst possible outcome for the project and try to think bigger of other possible outcomes apart from just one scenario. | 30 | 4 | 1.2 |
 
 # Assumptions
 ## Key assumptions and decisions
@@ -97,11 +98,13 @@ h. The same team will be working on the project throughout the entire Discipline
 
 
 # Software development process
-The software development process that the team decided to follow is the agile and scrum development process. The team believes that this development process is suited for the team because it suits the project needs, it is fast-moving, releasing often, and responsive to the product owner.
+For the software development process, the team is to follow the DAD framework whereby it follows a series of phases. These phases include inception phase, construction phase and transition phase. Each team member will be involved in all phases as part of the development process.
 
-There could be many changes to the project along the way, therefore, with the team moving in one direction, working in sprints of weeks, the team could always get the product owner’s feedback after building and releasing usable software. Besides, it is easier for the team to track bugs or roll back to a previous product version if something more serious is broken.
+The first phase is the inception phase. The inception phase is the very beginning of a development process. The inception phase generally is composed of setting the objectives and vision of how the project is going to turn out. Apart from that, the team will also have to identify some other factors related to the project such as the business problem, architecture, scope, release plan, risks, assumptions, team makeup, communication plans and escalation procedures. The team will have to make some documentation noting all these factors to be communicated with the product owner and stakeholders.
 
-The phases of this process consist of product backlog, sprint backlog, sprint design and development, release working software, feedback and validation (add to backlog) from the product owner, and planning the next sprint.
+Later on, once the project is approved, the team can proceed to the construction phase which is the phase whereby the team will start actually developing on the software at hand. First, the team will have to prove to the stakeholders that the architecture of the project is functional. After that, the team will start adding features into the game such as making the tanks move in different directions, making different modes, etc. After that, there may be some changes to the implementation of the programme and therefore, the team must address the changes highlighted by stakeholders during this phase. During the last part of the construction phase, the team will have to evaluate the project to determine if it suffices the requirements given by the stakeholders, if not, the team will have to add or change the items in the project until the requirements are satisfied.
+
+Last but not least, the team will need the project to be sufficiently ready for deployment in the transition phase where the product will generally be transitioned from the developers to the stakeholders. This means that the team will have to ensure that the product is consumable by the clients and ensure that they are ready to accept the product as the solution. If all goes well, the product can then be deployed into use.
 
 ![XX](https://user-images.githubusercontent.com/43836186/81886125-7c557b80-95ce-11ea-814a-7032149323c6.png)
 
