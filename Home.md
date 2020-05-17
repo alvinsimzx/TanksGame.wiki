@@ -37,8 +37,6 @@ There are several major stakeholders involve in this project, namely
 * Development Team: Develop a solution that the product owner wants and the users enjoy using.
 * User: Enjoy playing the game and provide constructive feedback.
 
-![XX](https://user-images.githubusercontent.com/43836186/81886125-7c557b80-95ce-11ea-814a-7032149323c6.png)
-
 # Cost estimation & Funding strategy 
 The team decided that a funding strategy is to be decided on should there be any circumstances that a need for funds is to occur. A total of three strategies were revealed to the team to choose from. The team eventually decided on using the stage-gate method for a secure funding approach. Stage gate is a way of funding whereby the project owner will provide the team with a sufficient amount of funding to last for a period of time or until a goal is reached. Once that period of time is up or if a goal is reached, the team will then receive some more funding to further the development process. If the project is not going as well as planned, the team will have to reevaluate the viability of the project to obtain further funding.
 
@@ -86,6 +84,8 @@ The software development process that the team decided to follow is the agile an
 There could be many changes to the project along the way, therefore, with the team moving in one direction, working in sprints of weeks, the team could always get the product owner’s feedback after building and releasing usable software. Besides, it is easier for the team to track bugs or roll back to a previous product version if something more serious is broken.
 
 The phases of this process consist of product backlog, sprint backlog, sprint design and development, release working software, feedback and validation (add to backlog) from the product owner, and planning the next sprint.
+
+![XX](https://user-images.githubusercontent.com/43836186/81886125-7c557b80-95ce-11ea-814a-7032149323c6.png)
 
 # Other project details
 
